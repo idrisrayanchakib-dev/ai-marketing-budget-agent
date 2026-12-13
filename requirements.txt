@@ -1,0 +1,6 @@
+# Python >= 3.10 required.
+# The core deterministic engine, CLI, evaluator, and hybrid Gemini REST client
+# use only the Python standard library (zero mandatory third-party runtime dependencies).
+#
+# Optional dev/test dependency (tests also run out-of-the-box with `python -m unittest`):
+pytest>=8.0.0
